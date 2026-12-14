@@ -51,7 +51,7 @@
     "dotenv": "^17.2.3",
     "drizzle-orm": "^0.45.4",
     "express": "^5.1.0",
-    "express-rate-limit": "^8.6.2",
+    "express-rate-limit": "^8.7.6",
     "google-auth-library": "^11.3.3",
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.2",
